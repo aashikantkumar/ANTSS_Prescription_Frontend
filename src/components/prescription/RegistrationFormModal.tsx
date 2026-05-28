@@ -58,7 +58,7 @@ export function RegistrationFormModal({ selectedPkg, onClose, onSuccess }: Regis
     const { signal } = controller;
     submitControllerRef.current = controller;
 
-    const generatedPassword = `P@ss${Math.random().toString(36).slice(-10)}`;
+    const generatedPassword = Math.random().toString(36).slice(-8) + Math.random().toString(36).slice(-8).toUpperCase();
 
     const payload: IRegisterRequest = {
       fullName: name,
